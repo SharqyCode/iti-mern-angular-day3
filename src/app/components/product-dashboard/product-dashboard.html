@@ -1,0 +1,15 @@
+<div class="wrapper">
+    <h1>Product Dashboard</h1>
+    <h3>Favorite Product: <span class="fav-prod">{{favoriteProduct}}</span></h3>
+    <div class="main-content">
+    <app-product-form (productAdded)="addProduct($event)"></app-product-form>
+    <ul class="product-list">
+        @for (product of products; track product.name) {
+        <app-product-item [product]="product" (deleteProd)="deleteProduct($index)"
+    (favorite)="markFavorite(product)" (update)="updateProduct($index, $event)"></app-product-item>
+        } @empty {
+        <li>There are no items.</li>
+        }
+    </ul>
+    </div>
+</div>

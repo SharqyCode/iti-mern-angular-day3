@@ -1,0 +1,23 @@
+<ul>
+  <li *ngFor="let msg of messages" [ngSwitch]="msg">
+    <div *ngSwitchCase="'warning'" class="box warning-theme">
+    <p>Warning: Password is weak!</p>
+  </div>
+
+  <div *ngSwitchCase="'error'" class="box error-theme">
+    <p>Error: Failed to load user data</p>
+  </div>
+
+  <div *ngSwitchCase="'success'" class="box success-theme">
+    <p>Success: Profile updated successfully</p>
+  </div>
+
+  <div *ngSwitchCase="'primary'" class="box primary-theme">
+    <p>Primary: New updates are available</p>
+  </div>
+
+  <div *ngSwitchDefault class="box gray-theme">
+    <p>Unknown: You may hav new messsages</p>
+  </div>
+  </li>
+</ul>

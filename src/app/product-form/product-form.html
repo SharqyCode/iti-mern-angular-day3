@@ -1,0 +1,15 @@
+<div class="form">
+  <div>
+    <label>Name</label>
+    <input [(ngModel)]="name" placeholder="Name" />
+  </div>
+  <div>
+    <label>Price</label>
+    <input type="number" [(ngModel)]="price" placeholder="Price" />
+  </div>
+<div>
+  <label>Category</label>
+  <input [(ngModel)]="category" placeholder="Category" />
+</div>
+  <button (click)="addProduct()">Add</button>
+</div>
